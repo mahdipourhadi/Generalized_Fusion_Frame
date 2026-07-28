@@ -1,0 +1,7 @@
+regime,P,B1_classical,B2_erasureOnly,B3_coloredOnly
+mild,-9.18,-6.11,-9.18,-6.11
+mild+colored,-10.50,-3.67,-4.56,-5.23
+moderate,-9.18,-3.11,-9.18,-3.11
+moderate+colored,-10.50,-1.92,-4.56,-2.06
+severe,-9.18,0.00,-9.18,0.00
+severe+colored,-11.27,0.00,-1.50,0.00
